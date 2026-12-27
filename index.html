@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Комната 588</title>
+<link rel="stylesheet" href="style.css?v=20261227b">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage" aria-label="Комната 588">
+
+    <img id="room" src="assets/room/room.png" alt="Комната с аппаратом и телевизором" draggable="false">
+
+    <!-- ===== panel digits ===== -->
+    <div class="digit" id="digit-0" style="left:158px;top:167px"><img src="assets/digits/2.png" alt="a"></div>
+    <div class="digit" id="digit-1" style="left:260px;top:167px"><img src="assets/digits/8.png" alt="b"></div>
+    <div class="digit" id="digit-2" style="left:358px;top:167px"><img src="assets/digits/0.png" alt="c"></div>
+
+    <!-- ===== slider tracks ===== -->
+    <div class="slider" data-i="0" style="left:144px;top:299px;height:418px">
+      <div class="handle" tabindex="0" role="slider" aria-label="Ползунок a" aria-valuemin="0" aria-valuemax="9"></div>
+    </div>
+    <div class="slider" data-i="1" style="left:250px;top:295px;height:419px">
+      <div class="handle" tabindex="0" role="slider" aria-label="Ползунок b" aria-valuemin="0" aria-valuemax="9"></div>
+    </div>
+    <div class="slider" data-i="2" style="left:352px;top:299px;height:419px">
+      <div class="handle" tabindex="0" role="slider" aria-label="Ползунок c" aria-valuemin="0" aria-valuemax="9"></div>
+    </div>
+
+    <!-- ===== TV screen ===== -->
+    <img id="noise" src="assets/noise-screen/noise-screen-01.png" alt="">
+    <img id="roomOverlay" src="assets/room/room-overlay.png" alt="">
+    <div id="screen">
+      <video id="video" preload="none" playsinline></video>
+      <div id="fallback">
+        <div class="fb-scan"></div>
+        <div class="fb-text">ЗДЕСЬ БУДЕТ<br>ВИДЕО ДИМЫ</div>
+        <div class="fb-sub">нет файла видео для этого кода</div>
+      </div>
+    </div>
+
+    <button id="confirm" aria-label="Включить запись" title="Включить запись"></button>
+
+    <div id="fx">
+      <div id="grain"></div>
+      <div id="scan"></div>
+      <div id="vig"></div>
+    </div>
+
+    <button id="sound" class="hud" aria-label="Звук" title="Звук">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M4 9v6h4l5 4V5L8 9H4z"/>
+        <path class="waves" d="M16 8c1.8 1.8 1.8 6.2 0 8M18.5 5.5c3 3 3 10 0 13"/>
+      </svg>
+    </button>
+
+    <div id="toast" role="status"></div>
+
+    <!-- ===== intro ===== -->
+    <div id="intro">
+      <div class="kicker">интерактивная сцена</div>
+      <h1>КОМНАТА 588</h1>
+      <p>Телевизор шипит. Три ползунка.<br>Один код. Одна запись.</p>
+      <button id="start">ВОЙТИ</button>
+      <div class="foot">звук включится после входа · лучше в наушниках</div>
+    </div>
+
+    <!-- ===== error flash ===== -->
+    <div id="flash"></div>
+  </div>
+</div>
+<script src="game.js?v=20261227b"></script>
+</body>
+</html>

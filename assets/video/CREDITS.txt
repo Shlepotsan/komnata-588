@@ -1,0 +1,22 @@
+Временные видео-заглушки (не финальные ролики Димы).
+
+666.mp4 — MDN, flower
+  https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+
+387.mp4 — Test Videos, Jellyfish (10 с)
+  https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_1MB.mp4
+
+514.mp4 — Test Videos, Sintel (10 с)
+  https://test-videos.co.uk/vids/sintel/mp4/h264/720/Sintel_720_10s_1MB.mp4
+
+262.mp4 — Test Videos, Big Buck Bunny (10 с)
+  https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
+800.mp4 — W3Schools, пример movie.mp4
+  https://www.w3schools.com/html/movie.mp4
+
+203.mp4 — Samplelib, sample-5s.mp4
+  https://samplelib.com/lib/preview/mp4/sample-5s.mp4
+
+Это только заглушки на время разработки. Перед публичным показом заменить
+своими роликами или проверить условия использования источников.
